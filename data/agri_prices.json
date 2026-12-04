@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T02:46:27Z",
+  "last_updated": "2026-12-04T16:32:47Z",
   "history": {
     "2026-08-17": [
       {
@@ -17652,11 +17652,11 @@
         "item": "尿素",
         "en": "Urea",
         "category": "化肥",
-        "price": 1712.0,
+        "price": 1705.0,
         "unit": "元/吨",
         "source": "live",
         "provider": "新浪期货 UR0",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "磷酸一铵",
@@ -17666,37 +17666,37 @@
         "unit": "元/吨",
         "source": "live-100ppi",
         "provider": "生意社报价中心(2026-12-04)",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "磷酸二铵",
         "en": "DAP",
         "category": "化肥",
-        "price": 8300.0,
+        "price": 8400.0,
         "unit": "元/吨",
         "source": "live-100ppi",
         "provider": "生意社报价中心(2026-12-04)",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "氯化钾",
         "en": "KCl",
         "category": "化肥",
-        "price": 3065.0,
+        "price": 3015.0,
         "unit": "元/吨",
         "source": "live-100ppi",
         "provider": "生意社报价中心(2026-12-04)",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "硫酸钾",
         "en": "SOP",
         "category": "化肥",
-        "price": 3950.0,
+        "price": 4000.0,
         "unit": "元/吨",
         "source": "live-100ppi",
         "provider": "生意社报价中心(2026-12-04)",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "复合肥",
@@ -17706,7 +17706,7 @@
         "unit": "元/吨",
         "source": "reference",
         "as_of": "2026-08-01",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "草甘膦",
@@ -17716,7 +17716,7 @@
         "unit": "元/吨",
         "source": "reference",
         "as_of": "2026-08-01",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "吡虫啉",
@@ -17726,7 +17726,7 @@
         "unit": "元/吨",
         "source": "reference",
         "as_of": "2026-08-01",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "多菌灵",
@@ -17736,7 +17736,7 @@
         "unit": "元/吨",
         "source": "live-100ppi",
         "provider": "生意社报价中心(2026-12-04)",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "阿维菌素",
@@ -17746,7 +17746,7 @@
         "unit": "元/吨",
         "source": "reference",
         "as_of": "2026-08-01",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "苹果",
@@ -17755,9 +17755,9 @@
         "price": 7.0,
         "unit": "元/公斤",
         "source": "live-moa",
-        "provider": "农业农村部批发价(全国25市场中位/均7.01)",
+        "provider": "农业农村部批发价(全国27市场中位/均7.18)",
         "as_of": "2026-12-04",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "柑橘类",
@@ -17766,31 +17766,31 @@
         "price": 4.0,
         "unit": "元/公斤",
         "source": "live-moa",
-        "provider": "农业农村部批发价(全国12市场中位/均3.75)",
+        "provider": "农业农村部批发价(全国14市场中位/均3.97)",
         "as_of": "2026-12-04",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "梨",
         "en": "Pear",
         "category": "水果",
-        "price": 3.3,
+        "price": 3.5,
         "unit": "元/公斤",
         "source": "live-moa",
-        "provider": "农业农村部批发价(全国18市场中位/均3.89)",
+        "provider": "农业农村部批发价(全国19市场中位/均3.91)",
         "as_of": "2026-12-04",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "桃",
         "en": "Peach",
         "category": "水果",
-        "price": 7.0,
+        "price": 8.25,
         "unit": "元/公斤",
         "source": "live-moa",
-        "provider": "农业农村部批发价(全国9市场中位/均8.26)",
+        "provider": "农业农村部批发价(全国10市场中位/均8.93)",
         "as_of": "2026-12-04",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "李子",
@@ -17800,7 +17800,7 @@
         "unit": "元/公斤",
         "source": "reference",
         "as_of": "2026-08-01",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "油茶",
@@ -17811,18 +17811,18 @@
         "source": "no-data",
         "as_of": "2026-12-04",
         "note": "暂无数据源，待农业农村部平台更新后自动补抓",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "scrape_time": "2026-12-04T16:32:47Z"
       },
       {
         "item": "水果价格指数(官方)",
         "en": "FruitIdxMOA",
         "category": "水果",
-        "price": 119.87,
+        "price": 120.24,
         "unit": "指数",
         "source": "live-moa",
         "provider": "农业农村部·全国农产品批发市场价格信息系统",
-        "as_of": "2026-12-03",
-        "scrape_time": "2026-12-04T02:46:27Z"
+        "as_of": "2026-12-04",
+        "scrape_time": "2026-12-04T16:32:47Z"
       }
     ]
   }
